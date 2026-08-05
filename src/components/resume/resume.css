@@ -1,0 +1,200 @@
+.resume__container {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 1.875rem;
+}
+
+.timeline {
+    background-color: var(--container-color);
+    padding: 1.875rem;
+    border-radius: var(--border-radius);
+    position: relative;
+    box-shadow: var(--shadow);
+}
+
+.timeline__item {
+    position: relative;
+    padding-left: 3.125rem;
+    padding-bottom: 3.125rem;
+}
+
+.timeline__item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline__item::before {
+    content: '';
+    width: 1px;
+    height: 100%;
+    background-color: var(--first-color);
+    position: absolute;
+    left: .25rem;
+    top: 0;
+}
+
+.timeline .icon-briefcase,
+.timeline .icon-graduation {
+    position: absolute;
+    left: -0.4375rem;
+    top: 0;
+    font-size: var(--h2-font-size);
+    color: var(--first-color);
+    background-color: var(--container-color);
+    padding: 0.4375rem 0;
+}
+
+.timeline__date {
+    color: #8b88b1;
+    font-size: var(--small-font-size);
+}
+
+.timeline__title {
+    font-size: var(--h3-font-size);
+    margin: 0.5rem 0;
+}
+
+/* 1. Reduce grid gap and add max-width to center it */
+.resume__container {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 1.25rem; /* reduced from 1.875rem */
+    max-width: 960px;     /* keeps the overall section from stretching too wide */
+    margin: 0 auto;       /* centers the container */
+}
+
+/* 2. Reduce card padding */
+.timeline {
+    background-color: var(--container-color);
+    padding: 1.25rem;     /* reduced from 1.875rem */
+    border-radius: var(--border-radius);
+    position: relative;
+    box-shadow: var(--shadow);
+}
+
+/* 3. Reduce vertical spacing between timeline items */
+.timeline__item {
+    position: relative;
+    padding-left: 2.5rem;   /* reduced from 3.125rem */
+    padding-bottom: 1.5rem; /* reduced from 3.125rem */
+}
+
+/* 4. Adjust heading spacing */
+.timeline__title {
+    font-size: var(--h3-font-size);
+    margin: 0.25rem 0;     /* reduced from 0.5rem */
+}
+
+/* 1. Pull the main section upward and reduce top padding */
+.resume {
+    padding-top: 1rem;     /* reduces space above the title */
+    margin-top: -1rem;     /* pulls section up if previous section has extra margin */
+}
+
+/* 2. Reduce the gap under the main heading */
+.section__title {
+    margin-bottom: 1.5rem; /* reduces gap between "Experience" title and cards */
+}
+
+/* 3. Keep container layout compact and aligned */
+.resume__container {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 1.25rem;
+    max-width: 960px;
+    margin: 0 auto;
+}
+.timeline__text {
+    color: var(--text-color);
+    font-size: var(--small-font-size);
+    line-height: 1.5;
+}
+
+/* resume.css */
+
+/* 1. Overall Section Padding & Alignment */
+.resume {
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.section__title {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+/* 2. Compact Grid Container Centered */
+.resume__container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 1rem;       /* Reduced gap to bring columns closer */
+    max-width: 820px;       /* Tightened width to center content tightly */
+    width: 100%;
+    margin: 0 auto;         /* Centers the grid container */
+    padding: 0 1rem;
+    box-sizing: border-box;
+}
+
+/* 3. Timeline Cards */
+.timeline {
+    background-color: var(--container-color);
+    padding: 1.25rem 1.5rem;
+    border-radius: var(--border-radius);
+    position: relative;
+    box-shadow: var(--shadow);
+}
+
+.timeline__item {
+    position: relative;
+    padding-left: 2.25rem;
+    padding-bottom: 1.25rem;
+}
+
+.timeline__item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline__item::before {
+    content: '';
+    width: 1px;
+    height: 100%;
+    background-color: var(--first-color);
+    position: absolute;
+    left: 0.25rem;
+    top: 0;
+}
+
+.timeline .icon-briefcase,
+.timeline .icon-graduation {
+    position: absolute;
+    left: -0.4375rem;
+    top: 0;
+    font-size: var(--h2-font-size);
+    color: var(--first-color);
+    background-color: var(--container-color);
+    padding: 0.25rem 0;
+}
+
+.timeline__date {
+    color: #8b88b1;
+    font-size: var(--small-font-size);
+}
+
+.timeline__title {
+    font-size: var(--h3-font-size);
+    margin: 0.25rem 0;
+}
+
+.timeline__text {
+    font-size: var(--small-font-size);
+    color: var(--text-color);
+    line-height: 1.4;
+}
+
+/* 4. Responsive Breakpoint for Mobile Screens */
+@media screen and (max-width: 768px) {
+    .resume__container {
+        grid-template-columns: 1fr;
+        row-gap: 1.5rem;
+    }
+}

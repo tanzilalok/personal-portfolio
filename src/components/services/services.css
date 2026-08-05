@@ -1,0 +1,101 @@
+.services__icon {
+    font-size: 2.5rem;
+    color: #6c6ce9; /* adjust to match your color theme */
+    margin-bottom: 1rem;
+}
+.services__container {
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 1.875rem;
+}
+
+.services__card {
+    text-align: center;
+    padding: 1.875rem;
+    border-radius: var(--border-radius);
+    background-color: var(--container-color);
+    transition: all 0.3s ease-in-out;
+}
+
+.services__card:hover {
+    transform: translateY(-10px);
+}
+
+.services__card:nth-child(1) {
+    background-color: #6c6ce9;
+    box-shadow: 0px 5px 20px 0px rgba(108, 108, 233, 0.15);
+}
+
+.services__card:nth-child(2) {
+    background-color: #f9d71c;
+    box-shadow: 0px 5px 20px 0px rgba(249, 215, 76, 0.15);
+}
+
+.services__card:nth-child(3) {
+    background-color: #ff4d61;
+    box-shadow: 0px 5px 20px 0px rgba(255, 77, 97, 0.15);
+}
+/*.services__card:nth-child(1),
+.services__card:nth-child(2),
+.services__card:nth-child(3) {
+    background-color: #fff;
+    box-shadow: 0px 5px 20px 0px rgba(0, 0, 0, 0.05);
+}*/
+
+.services__img {
+    margin-bottom: 1.25rem;
+}
+
+.services__title {
+    font-size: var(--h3-font-size);
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+.services__description {
+    color: #f8f9fa;
+}
+
+.services__card:nth-child(2) .services__title {
+    color: var(--title-color);
+}
+
+.services__card:nth-child(2) .services__description {
+    color: var(--text-color);
+}
+
+.services {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 0;
+    box-sizing: border-box;
+    scroll-margin-top: 0;
+}
+
+.services__container {
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 1.875rem;
+    max-width: 1080px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.services__card {
+    text-align: center;
+    padding: 2.5rem 1.875rem;
+    border-radius: var(--border-radius);
+    background-color: var(--container-color);
+    transition: all 0.3s ease-in-out;
+}
+
+.services__title {
+    font-size: var(--h3-font-size);
+    margin-bottom: 1rem;
+}
+
+.services__description {
+    font-size: var(--small-font-size);
+    line-height: 1.6;
+}
